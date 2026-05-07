@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="cat2.xsl" ?>
+<catalog>
+  <cd>
+    <title>Future Nostalgia</title>
+    <artist>Dua Lipa</artist>
+    <country>UK</country>
+    <company>Warner Music</company>
+    <price>11.50</price>
+    <year>2020</year>
+  </cd>
+  <cd>
+    <title>25</title>
+    <artist>Adele</artist>
+    <country>UK</country>
+    <company>XL Recordings</company>
+    <price>12.00</price>
+    <year>2015</year>
+  </cd>
+  <cd>
+    <title>Thriller</title>
+    <artist>Michael Jackson</artist>
+    <country>USA</country>
+    <company>Epic</company>
+    <price>13.90</price>
+    <year>1982</year>
+  </cd>
+  <cd>
+    <title>Divide</title>
+    <artist>Ed Sheeran</artist>
+    <country>UK</country>
+    <company>Asylum</company>
+    <price>10.50</price>
+    <year>2017</year>
+  </cd>
+  <cd>
+    <title>1989</title>
+    <artist>Taylor Swift</artist>
+    <country>USA</country>
+    <company>Big Machine</company>
+    <price>11.20</price>
+    <year>2014</year>
+  </cd>
+  <cd>
+    <title>Justice</title>
+    <artist>Justin Bieber</artist>
+    <country>Canada</country>
+    <company>Def Jam</company>
+    <price>10.90</price>
+    <year>2021</year>
+  </cd>
+  <cd>
+    <title>After Hours</title>
+    <artist>The Weeknd</artist>
+    <country>Canada</country>
+    <company>XO</company>
+    <price>11.30</price>
+    <year>2020</year>
+  </cd>
+  <cd>
+    <title>Unorthodox Jukebox</title>
+    <artist>Bruno Mars</artist>
+    <country>USA</country>
+    <company>Atlantic</company>
+    <price>9.80</price>
+    <year>2012</year>
+  </cd>
+  <cd>
+    <title>Scorpion</title>
+    <artist>Drake</artist>
+    <country>Canada</country>
+    <company>Cash Money</company>
+    <price>10.70</price>
+    <year>2018</year>
+  </cd>
+  <cd>
+    <title>Born This Way</title>
+    <artist>Lady Gaga</artist>
+    <country>USA</country>
+    <company>Interscope</company>
+    <price>10.90</price>
+    <year>2011</year>
+  </cd>
+</catalog>
